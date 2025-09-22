@@ -1,0 +1,4 @@
+ParticipantID,InterventionGroup,ControlGroup,PreBMI,PostBMI,FollowUpBMI
+P001,Yes,No,25.3,24.1,23.8
+P002,No,Yes,28.1,27.9,28.0
+P003,Yes,No,26.5,25.0,24.5
